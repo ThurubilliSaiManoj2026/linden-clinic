@@ -1,0 +1,10 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #19302c; background: #f4f6f2; }
+main { max-width: 42rem; margin: 7vh auto; padding: 1.5rem; }
+h1 { font-size: clamp(1.75rem, 5vw, 2.75rem); letter-spacing: -.045em; margin-bottom: .5rem; }
+p, li { line-height: 1.55; }
+button { padding: .75rem 1.2rem; border-radius: .6rem; border: 1px solid #305247; font: inherit; }
+#start { color: white; background: #235244; }
+button:disabled { opacity: .55; }
+ol { padding: 0; list-style: none; }
+li { padding: .7rem 0; border-bottom: 1px solid #cbd6cf; }
+#state, #partial { color: #425a50; }
