@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clinic voice check</title><link rel="stylesheet" href="/voice-check.css"></head>
+<body><main>
+<h1>Clinic voice check</h1>
+<p>Use a demo name and number. Ask for Dr Asha Rao’s availability tomorrow.</p>
+<div><button id="start">Start call</button> <button id="end" disabled>End call</button></div>
+<p id="state" role="status">Ready to call</p>
+<ol id="transcript" aria-label="Call transcript" aria-live="polite"></ol>
+<p id="partial"></p>
+<audio id="remote" autoplay></audio>
+</main><script type="module" src="/voice-check.js"></script></body></html>

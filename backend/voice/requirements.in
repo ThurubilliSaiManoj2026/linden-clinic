@@ -1,0 +1,2 @@
+-r ../requirements.in
+pipecat-ai[elevenlabs,google,silero,webrtc]==1.17.0
